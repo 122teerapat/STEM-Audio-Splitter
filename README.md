@@ -28,8 +28,8 @@ A desktop app that uses Meta's **Demucs** AI model to separate any song into ind
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/yourname/audio-splitter.git
-cd audio-splitter
+git clone https://github.com/jjsochue/STEM-Audio-Splitter.git
+cd STEM-Audio-Splitter
 
 # 2. Create and activate a virtual environment
 python -m venv venv
@@ -40,7 +40,7 @@ venv\Scripts\activate      # Windows
 pip install -r requirements.txt
 ```
 
-> **Note:** PyTorch with CUDA support requires a separate install step on some systems.  
+> **Note:** PyTorch with CUDA support requires a separate install step on some systems.
 > See [pytorch.org/get-started](https://pytorch.org/get-started/locally/) if you want GPU acceleration.
 
 The Demucs model weights (~80 MB) are downloaded automatically on first run.
@@ -54,7 +54,7 @@ python main.py
 ```
 
 1. **Drop a file** onto the drop zone (or click to browse)
-2. Click **Start Splitting** — processing takes 30 s – 2 min depending on hardware
+2. Click **Start Splitting** — processing takes 30 s to 2 min depending on hardware
 3. Use the **stem controls** to play, mute, solo, or adjust volume per track
 4. Click **Open Folder** to access the saved stem files
 
@@ -69,7 +69,7 @@ python main.py
 ## Project Structure
 
 ```
-audio-splitter/
+STEM-Audio-Splitter/
 ├── main.py                  # Entry point
 ├── requirements.txt
 ├── src/
@@ -91,6 +91,7 @@ audio-splitter/
 Stems are saved to `~/Music/STEM Splits/<song name>/` by default. You can change the output folder from the app's Output section.
 
 Each stem is saved as a WAV file:
+
 ```
 vocals.wav
 drums.wav

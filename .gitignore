@@ -21,15 +21,12 @@ env/
 
 # PyInstaller
 *.spec
-dist/
-build/
 
 # Outputs (keep folder, ignore contents)
 outputs/*
 !outputs/.gitkeep
 
 # Demucs model cache
-~/.cache/torch/
 pretrained_models/
 
 # IDE
